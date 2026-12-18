@@ -10,9 +10,13 @@
   <body>
     <!-- <model-viewer> HTML element -->
     <model-viewer src="RING.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" exposure="2">
-      <div class="progress-bar hide" slot="progress-bar">
-          <div class="update-bar"></div>
-      </div>
+     <div class="progress-bar hide" slot="progress-bar">
+  <div class="loader-content">
+    <div class="spinner"></div>
+    <div class="loader-text">Подождите, идёт загрузка…</div>
+  </div>
+  <div class="update-bar"></div>
+</div>
       <button slot="ar-button" id="ar-button">
           View in your space
       </button>
